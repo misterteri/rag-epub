@@ -1,0 +1,10 @@
+# Thinking-disabled judge model for the RAGAS eval harness.
+# qwen3.5 is a hybrid reasoning model; left on, it emits thousands of <think>
+# tokens per call, which both pollutes RAGAS's structured-output parsing and makes
+# the (already concurrent) judge calls time out. The /no_think system directive
+# turns reasoning off so each judge call is fast and returns clean output.
+#
+# Build once:
+#   ollama create qwen3.5-nothink -f eval/Modelfile.nothink
+FROM qwen3.5:0.8b
+SYSTEM "/no_think"

@@ -1,0 +1,36 @@
+services:
+  weaviate-rag-epub:
+    container_name: weaviate-rag-epub
+    image: semitechnologies/weaviate:1.37.11
+    ports: # expose container's port to the host machine
+      - "8080:8080"
+      - "50051:50051"
+    restart: no
+    volumes:
+      - ./weaviate_data_rag_epub:/var/lib/weaviate
+    environment:
+      PERSISTENCE_DATA_PATH: "/var/lib/weaviate"
+      CLUSTER_NAME: "weaviate-cluster-rag-epub"
+      # Pin the Raft node id so it stays stable across container recreations.
+      # Without this Weaviate uses the random container hostname, and a recreated
+      # container no longer matches the persisted cluster metadata -> "leader not found".
+      CLUSTER_HOSTNAME: "node1"
+     
+    command:
+      - --host=0.0.0.0
+      - --port=8080
+      - --scheme=http
+
+  # Opt-in tracing dashboard. Only needed when running with RAG_TRACE=phoenix.
+  # Open http://localhost:6006. Traces persist in ./phoenix_data_rag_epub.
+  phoenix-rag-epub:
+    container_name: phoenix-rag-epub
+    image: arizephoenix/phoenix:17.18.0
+    ports:
+      - "6006:6006"   # web UI + OTLP-over-HTTP collector
+      - "4317:4317"   # OTLP-over-gRPC collector
+    restart: no
+    volumes:
+      - ./phoenix_data_rag_epub:/mnt/data
+    environment:
+      PHOENIX_WORKING_DIR: /mnt/data

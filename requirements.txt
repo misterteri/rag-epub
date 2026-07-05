@@ -1,0 +1,58 @@
+# --- rag-epub project dependencies ---
+# Install with: pip install -r requirements.txt
+#
+# Note: torch is installed as a CPU build here. The embedding model
+# (BAAI/bge-small-en-v1.5) is tiny and runs fine on CPU. The LLM runs
+# on the GPU via Ollama's own runtime, not via torch.
+
+# LlamaIndex (modular packages)
+llama-index-core>=0.11,<0.13
+llama-index-embeddings-huggingface>=0.3
+llama-index-llms-ollama>=0.3
+# LiteLLM bridge for API generators (e.g. Gemini); <0.4 keeps llama-index-core <0.13.
+llama-index-llms-litellm>=0.2,<0.4
+# Pinned exact: this adapter + weaviate-client are a fragile pair (see the weaviate-client
+# note below). A fresh resolve of `>=1.1` pulled a newer adapter that imports a symbol only in
+# weaviate-client >=4.22 (which we cap out) -> ImportError on load in CI. 1.3.1 is the proven combo.
+llama-index-vector-stores-weaviate==1.3.1
+llama-index-readers-file>=0.2
+
+# Embeddings backend
+sentence-transformers>=3.0
+torch>=2.2
+
+# EPUB parsing (required by llama-index EpubReader)
+EbookLib>=0.18
+html2text>=2024.2.26
+
+# Vector store client. Pinned exact to the proven combo with the adapter above.
+# 4.22 removed `_ContextManagerWrapper`, which the adapter imports (ImportError on load); a
+# ranged pin let CI drift off 4.18.3 to a version missing the symbol. Exact pin = reproducible.
+weaviate-client==4.18.3
+
+# Web UI
+gradio>=4.44
+
+# Testing
+pytest>=8.0
+
+# Evaluation (RAGAS judge + golden Q&A scoring).
+# RAGAS 0.2 predates the langchain 1.x line and hard-imports modules that only
+# exist in the 0.3.x era, so the whole langchain stack is pinned to <0.4.
+ragas>=0.2,<0.3
+langchain>=0.3,<0.4
+langchain-core>=0.3,<0.4
+langchain-community>=0.3,<0.4
+langchain-openai>=0.2,<0.3
+langchain-ollama>=0.2,<0.3
+datasets>=2.19
+# Optional: API judges (e.g. Gemini) via LiteLLM, swappable with RAG_JUDGE_MODEL.
+litellm>=1.40
+
+# Optional: Phoenix tracing dashboard (RAG_TRACE=phoenix). The server runs in
+# Docker (see compose.yaml); only the lightweight instrumentation lives here.
+# PIN <4: the 4.x instrumentor requires llama-index-core >= 0.14.19, which breaks
+# our llama-index-core <0.13 pin. pip won't catch it (enforced at instrument()
+# time, not install) — 4.x installs then silently no-ops. 3.3.3 is verified.
+openinference-instrumentation-llama-index>=3,<4
+arize-phoenix-otel>=0.6

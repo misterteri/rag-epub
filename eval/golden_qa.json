@@ -1,0 +1,702 @@
+[
+  {
+    "question": "What object in the room does the narrator of The Yellow Wallpaper become obsessed with?",
+    "ground_truth": "The yellow wallpaper in the room.",
+    "book": "the-yellow-wallpaper",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In The Yellow Wallpaper, who is John?",
+    "ground_truth": "The narrator's husband, a physician who controls her rest-cure treatment.",
+    "book": "the-yellow-wallpaper",
+    "type": "character",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What treatment is the narrator of The Yellow Wallpaper prescribed for her condition?",
+    "ground_truth": "The rest cure: she is forbidden to work or write and made to rest.",
+    "book": "the-yellow-wallpaper",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What does the narrator of The Yellow Wallpaper come to believe she sees moving within the pattern?",
+    "ground_truth": "A woman (or women) creeping behind the pattern, trying to get out.",
+    "book": "the-yellow-wallpaper",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In Pride and Prejudice, who does Elizabeth Bennet marry by the end of the novel?",
+    "ground_truth": "Mr. Darcy (Fitzwilliam Darcy).",
+    "book": "pride-and-prejudice",
+    "type": "character",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the name of Mr. Darcy's estate in Pride and Prejudice?",
+    "ground_truth": "Pemberley.",
+    "book": "pride-and-prejudice",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the surname of the five sisters at the center of Pride and Prejudice?",
+    "ground_truth": "Bennet.",
+    "book": "pride-and-prejudice",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which clergyman cousin proposes to Elizabeth Bennet and is rejected?",
+    "ground_truth": "Mr. Collins (William Collins).",
+    "book": "pride-and-prejudice",
+    "type": "character",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who creates the creature in Frankenstein?",
+    "ground_truth": "Victor Frankenstein.",
+    "book": "frankenstein",
+    "type": "character",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In what region does Victor pursue the creature at the end of Frankenstein?",
+    "ground_truth": "The Arctic, among the frozen ice of the far North.",
+    "book": "frankenstein",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who narrates the framing story of Frankenstein through letters to his sister?",
+    "ground_truth": "Robert Walton, an Arctic explorer.",
+    "book": "frankenstein",
+    "type": "character",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the name of the captain obsessed with hunting the white whale in Moby-Dick?",
+    "ground_truth": "Captain Ahab.",
+    "book": "moby-dick",
+    "type": "character",
+    "difficulty": "easy"
+  },
+  {
+    "question": "By what name does the narrator of Moby-Dick ask to be called?",
+    "ground_truth": "Ishmael (\"Call me Ishmael\").",
+    "book": "moby-dick",
+    "type": "quote-attribution",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the name of Captain Ahab's ship in Moby-Dick?",
+    "ground_truth": "The Pequod.",
+    "book": "moby-dick",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What kind of animal is Moby Dick?",
+    "ground_truth": "A white sperm whale.",
+    "book": "moby-dick",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What kind of creature is Count Dracula?",
+    "ground_truth": "A vampire.",
+    "book": "dracula",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which professor leads the effort to destroy Dracula?",
+    "ground_truth": "Professor Abraham Van Helsing.",
+    "book": "dracula",
+    "type": "character",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In which region is Count Dracula's castle located?",
+    "ground_truth": "Transylvania.",
+    "book": "dracula",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which young Englishman visits Dracula's castle at the start of the novel?",
+    "ground_truth": "Jonathan Harker.",
+    "book": "dracula",
+    "type": "character",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which two cities is A Tale of Two Cities set in?",
+    "ground_truth": "London and Paris.",
+    "book": "tale-of-two-cities",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who sacrifices his life at the guillotine at the end of A Tale of Two Cities?",
+    "ground_truth": "Sydney Carton.",
+    "book": "tale-of-two-cities",
+    "type": "character",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the famous opening line of A Tale of Two Cities?",
+    "ground_truth": "It was the best of times, it was the worst of times.",
+    "book": "tale-of-two-cities",
+    "type": "quote-attribution",
+    "difficulty": "easy"
+  },
+  {
+    "question": "During which historical event is A Tale of Two Cities set?",
+    "ground_truth": "The French Revolution.",
+    "book": "tale-of-two-cities",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who is Sherlock Holmes's friend and biographer?",
+    "ground_truth": "Dr. John Watson.",
+    "book": "sherlock-holmes",
+    "type": "character",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In 'A Scandal in Bohemia', which woman outwits Sherlock Holmes?",
+    "ground_truth": "Irene Adler.",
+    "book": "sherlock-holmes",
+    "type": "character",
+    "difficulty": "medium"
+  },
+  {
+    "question": "At what London address does Sherlock Holmes live?",
+    "ground_truth": "221B Baker Street.",
+    "book": "sherlock-holmes",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What happens to Dorian Gray's portrait as he leads a life of sin?",
+    "ground_truth": "The portrait ages and grows hideous and corrupted while Dorian himself stays young and beautiful.",
+    "book": "dorian-gray",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who painted the portrait of Dorian Gray?",
+    "ground_truth": "Basil Hallward.",
+    "book": "dorian-gray",
+    "type": "character",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which cynical aristocrat influences Dorian Gray with his hedonistic philosophy?",
+    "ground_truth": "Lord Henry Wotton.",
+    "book": "dorian-gray",
+    "type": "character",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What does Dorian Gray do to the portrait at the very end of the novel?",
+    "ground_truth": "He stabs/slashes the portrait, which kills him and restores the painting to its original beauty.",
+    "book": "dorian-gray",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the narrator in The Yellow Wallpaper write secretly in her journal?",
+    "ground_truth": "Her husband John has forbidden her from working and writing, believing intellectual activity worsens her nervous condition, so she must be sly about it to avoid his opposition.",
+    "book": "the-yellow-wallpaper",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who marries Jane Bennet in Pride and Prejudice?",
+    "ground_truth": "Mr. Charles Bingley.",
+    "book": "pride-and-prejudice",
+    "type": "character",
+    "difficulty": "medium"
+  },
+  {
+    "question": "At which university does Victor Frankenstein study natural philosophy and learn the secret of bestowing life?",
+    "ground_truth": "The University of Ingolstadt.",
+    "book": "frankenstein",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the creature in Frankenstein ultimately turn against his creator Victor?",
+    "ground_truth": "Victor abandons and rejects the creature at birth, refuses to create a female companion for him as promised, and the creature is met with horror and violence by every human he encounters despite his initial goodwill, driving him to vengeance.",
+    "book": "frankenstein",
+    "type": "multi-hop",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who is the chief mate of the Pequod in Moby-Dick?",
+    "ground_truth": "Starbuck, a native of Nantucket and a Quaker by descent.",
+    "book": "moby-dick",
+    "type": "character",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the name of Jonathan Harker's fiancée at the start of Dracula?",
+    "ground_truth": "Mina Murray (who later becomes Mina Harker after their marriage).",
+    "book": "dracula",
+    "type": "character",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is Doctor Manette's daughter's name in A Tale of Two Cities?",
+    "ground_truth": "Lucie Manette.",
+    "book": "tale-of-two-cities",
+    "type": "character",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In 'The Adventure of the Speckled Band', what creature is used as the murder weapon?",
+    "ground_truth": "A venomous swamp adder, described by Holmes as the deadliest snake in India, sent through a ventilator above the victim's bed.",
+    "book": "sherlock-holmes",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In 'The Red-Headed League', what crime is the league secretly designed to conceal?",
+    "ground_truth": "A tunnel being dug from the cellar of Jabez Wilson's pawnshop into the vault of the adjacent City and Suburban Bank in order to steal French gold.",
+    "book": "sherlock-holmes",
+    "type": "factual",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What wish does Dorian Gray make upon first seeing his completed portrait?",
+    "ground_truth": "He wishes that the portrait would grow old in his place while he himself stays forever young, declaring he would give his soul for such an arrangement.",
+    "book": "dorian-gray",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In Moby-Dick, what is the name of the ship that finds and rescues the sole survivor of the Pequod at the very end?",
+    "ground_truth": "The Rachel, which was cruising back and forth searching for her own missing crewmen, picks up the survivor.",
+    "book": "moby-dick",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In Moby-Dick, who are the two retired Quaker captains who own the Pequod and arrange for Ishmael to sign on?",
+    "ground_truth": "Captain Peleg and Captain Bildad, both retired Nantucket Quaker whalemen, are the ship's principal owners who ship Ishmael.",
+    "book": "moby-dick",
+    "type": "character",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In Moby-Dick, what reward does Captain Ahab nail to the mast for whoever first sights the white whale?",
+    "ground_truth": "A gold Spanish ounce, a sixteen-dollar gold coin (the doubloon), which he nails to the main-mast.",
+    "book": "moby-dick",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In Moby-Dick, which crew member protests Ahab's hunt by calling it madness to seek vengeance on a dumb brute?",
+    "ground_truth": "Starbuck, the chief mate, protests that being enraged with a dumb thing seems blasphemous.",
+    "book": "moby-dick",
+    "type": "quote-attribution",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to Moby-Dick, how did Captain Ahab lose his leg?",
+    "ground_truth": "Moby Dick sheared off Ahab's leg with his sickle-shaped lower jaw during an earlier whaling encounter.",
+    "book": "moby-dick",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who is Queequeg in Moby-Dick, and what startles Ishmael about his appearance when they first share a room?",
+    "ground_truth": "Queequeg is a South Sea harpooneer; Ishmael is startled to find him a heavily tattooed 'cannibal' savage whose face and body are covered in dark squares, and who peddles embalmed heads.",
+    "book": "moby-dick",
+    "type": "character",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In Moby-Dick, who delivers the 'pasteboard masks' speech, insisting that if man will strike, he must strike through the mask?",
+    "ground_truth": "Captain Ahab, defending his pursuit to Starbuck, declares that all visible objects are pasteboard masks and that one must strike through the mask.",
+    "book": "moby-dick",
+    "type": "quote-attribution",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In Moby-Dick, what is the name of the small wooden idol that Queequeg worships?",
+    "ground_truth": "His idol is named Yojo, described as his little black god.",
+    "book": "moby-dick",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In Moby-Dick, what danger does the narrator warn about for a dreamy young man standing lookout at the mast-head?",
+    "ground_truth": "Lulled into a trance-like reverie, such a lookout loses his sense of identity and may slip, fall from the mast, and drown, never to rise again.",
+    "book": "moby-dick",
+    "type": "thematic",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In Moby-Dick, the Parsee Fedallah prophesies that only hemp can kill Ahab; how does Ahab actually meet his death?",
+    "ground_truth": "During the final chase the flying harpoon line (a hemp rope) catches Ahab around the neck and yanks him out of the boat to his death, fulfilling the prophecy that 'hemp only' could kill him.",
+    "book": "moby-dick",
+    "type": "multi-hop",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In Moby-Dick, after the vessel goes under, what floating object saves the narrator from drowning until another ship finds him, and what had it first been built to be?",
+    "ground_truth": "He is kept afloat by a coffin that had been converted into a life-buoy; it shot up from the sunken ship, and he clung to it for nearly a day and night before being rescued.",
+    "book": "moby-dick",
+    "type": "vocab-gap",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In Dracula, what was the name and origin of the derelict schooner that ran aground at Whitby carrying Dracula's cargo?",
+    "ground_truth": "It was the Demeter, a Russian schooner sailing from Varna, laden mostly with ballast of silver sand and boxes of earth.",
+    "book": "dracula",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "When the storm-driven ship reached Whitby harbour in Dracula, what did onlookers find at the ship's wheel?",
+    "ground_truth": "They found a dead man, a corpse lashed to the helm, its head drooping and swinging to and fro with the ship's motion.",
+    "book": "dracula",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In Dracula, who is Quincey Morris and where does he come from?",
+    "ground_truth": "Quincey P. Morris is one of Lucy Westenra's suitors, an American from Texas.",
+    "book": "dracula",
+    "type": "character",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the name of the English estate near Purfleet that Count Dracula purchases in Dracula?",
+    "ground_truth": "The estate is called Carfax, a walled property of about twenty acres at Purfleet.",
+    "book": "dracula",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In Dracula, who welcomes Jonathan Harker with the words \"Welcome to my house! Enter freely and of your own will!\"?",
+    "ground_truth": "Count Dracula speaks these words as he greets Jonathan Harker at the door of his castle.",
+    "book": "dracula",
+    "type": "quote-attribution",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How many marriage proposals does Lucy Westenra receive in a single day in Dracula, and from whom?",
+    "ground_truth": "She receives three proposals in one day: from Dr. John Seward, Quincey Morris, and Arthur Holmwood.",
+    "book": "dracula",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In Dracula, what peculiar habit does Dr. Seward's asylum patient Renfield display?",
+    "ground_truth": "Renfield catches and eats living creatures such as flies and spiders, a habit Seward calls zoophagous (life-eating).",
+    "book": "dracula",
+    "type": "character",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In the closing Note of Dracula, what do Mina and Jonathan name their son, and what is significant about his birthday?",
+    "ground_truth": "They name the boy Quincey, and his birthday falls on the same day that Quincey Morris died; Mina believes some of Morris's spirit passed into him.",
+    "book": "dracula",
+    "type": "thematic",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In Dracula, which ancient conqueror does the Count boast is his blood ancestor while recounting the proud history of his people?",
+    "ground_truth": "Dracula boasts of his Szekely race and claims the blood of Attila the Hun runs in his veins.",
+    "book": "dracula",
+    "type": "vocab-gap",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In Dracula, the American who had earlier sought Lucy's hand takes part in slaying the Count; who is he and what does he do in that final fight?",
+    "ground_truth": "It is Quincey Morris, the Texan who had proposed to Lucy; he drives his bowie knife into Dracula's heart (while Jonathan shears the throat) and dies from the wounds he suffered.",
+    "book": "dracula",
+    "type": "multi-hop",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In A Tale of Two Cities, what one-word verdict is written on the paper handed to Jerry Cruncher at the end of Charles Darnay's treason trial at the Old Bailey?",
+    "ground_truth": "The verdict is \"Acquitted\" — Darnay is found not guilty and released.",
+    "book": "tale-of-two-cities",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In A Tale of Two Cities, by what name is the Marquis's nephew known while living in England?",
+    "ground_truth": "He is known in England as Charles Darnay.",
+    "book": "tale-of-two-cities",
+    "type": "character",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What are the closing words of Sydney Carton's final reflection at the end of A Tale of Two Cities?",
+    "ground_truth": "\"It is a far, far better thing that I do, than I have ever done; it is a far, far better rest that I go to than I have ever known.\"",
+    "book": "tale-of-two-cities",
+    "type": "quote-attribution",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In A Tale of Two Cities, what reply does the Tellson's Bank passenger (Mr. Jarvis Lorry) send back with the messenger Jerry on the Dover road?",
+    "ground_truth": "He tells Jerry his answer is \"Recalled to life.\"",
+    "book": "tale-of-two-cities",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In A Tale of Two Cities, what initials does Defarge find scratched on the wall of cell One Hundred and Five, North Tower, and whose name do they stand for?",
+    "ground_truth": "The initials are \"A. M.\", which Defarge identifies as Alexandre Manette.",
+    "book": "tale-of-two-cities",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In A Tale of Two Cities, what does the grieving peasant woman kneeling by the roadside cross beg of the Marquis as her petition?",
+    "ground_truth": "She begs that a small piece of stone or wood bearing her dead husband's name be placed over his grave to mark where he lies.",
+    "book": "tale-of-two-cities",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In A Tale of Two Cities, what single recurring word does Dickens use as a motif to describe the pervasive condition of the poor in the Saint Antoine quarter of Paris?",
+    "ground_truth": "Hunger — the word is repeated throughout the description as the prevailing condition everywhere in Saint Antoine.",
+    "book": "tale-of-two-cities",
+    "type": "thematic",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In A Tale of Two Cities, when a large barrel of red drink smashes on the cobblestones outside a shop in a poor Paris district, how do the famished neighbors respond to the liquid running into the street?",
+    "ground_truth": "They rush to scoop up and drink the spilled wine straight from the street, staining their hands, faces, and feet and smearing their mouths with it.",
+    "book": "tale-of-two-cities",
+    "type": "vocab-gap",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In A Tale of Two Cities, during the fall of the Bastille the one composed figure in the mob is a woman who kills the captured commander who had defended the fortress. Who is she married to?",
+    "ground_truth": "She is Madame Defarge, wife of Monsieur Defarge, the wine-shop keeper of Saint Antoine; she treads on the governor's neck and cuts off his head.",
+    "book": "tale-of-two-cities",
+    "type": "multi-hop",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In Pride and Prejudice, what is the name of the estate that Mr. Bingley leases when he first arrives in the neighbourhood?",
+    "ground_truth": "Mr. Bingley leases Netherfield Park, a house near Longbourn taken by a wealthy young man from the north of England.",
+    "book": "pride-and-prejudice",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the famous opening sentence of Pride and Prejudice?",
+    "ground_truth": "\"It is a truth universally acknowledged, that a single man in possession of a good fortune must be in want of a wife.\"",
+    "book": "pride-and-prejudice",
+    "type": "quote-attribution",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who is Georgiana Darcy in Pride and Prejudice, and how does she appear when Elizabeth first meets her?",
+    "ground_truth": "Georgiana is Mr. Darcy's younger sister, a little more than sixteen years old; though rumoured to be proud, Elizabeth finds her tall, womanly, and only exceedingly shy.",
+    "book": "pride-and-prejudice",
+    "type": "character",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In Pride and Prejudice, who declares \"In vain have I struggled. It will not do. My feelings will not be repressed,\" and on what occasion?",
+    "ground_truth": "Mr. Darcy says it when he makes his first proposal of marriage to Elizabeth at the Hunsford Parsonage.",
+    "book": "pride-and-prejudice",
+    "type": "quote-attribution",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In Pride and Prejudice, how does Charlotte Lucas justify her decision to accept Mr. Collins's marriage proposal?",
+    "ground_truth": "Charlotte says she is not romantic and never was; she asks only for a comfortable home, and given Mr. Collins's character and situation she is convinced her chance of happiness is as fair as most people's.",
+    "book": "pride-and-prejudice",
+    "type": "thematic",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to Mr. Darcy's letter to Elizabeth in Pride and Prejudice, how large is his sister Georgiana's fortune?",
+    "ground_truth": "Georgiana Darcy's fortune is thirty thousand pounds.",
+    "book": "pride-and-prejudice",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In Pride and Prejudice, what drove George Wickham to try to persuade Darcy's teenage sister to run away and marry him in secret the previous summer?",
+    "ground_truth": "His main aim was to obtain her fortune of thirty thousand pounds, though Darcy suspects the wish to take revenge on him was also a strong motive.",
+    "book": "pride-and-prejudice",
+    "type": "vocab-gap",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In Pride and Prejudice, why is Mr. Collins set to inherit Longbourn, and what does this mean for Mr. Bennet's daughters?",
+    "ground_truth": "Mr. Bennet's estate is entailed, in default of male heirs, on a distant relation, Mr. Collins; because Mr. Bennet has only daughters, they cannot inherit, so Longbourn will pass to Mr. Collins.",
+    "book": "pride-and-prejudice",
+    "type": "multi-hop",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In 'The Adventure of the Engineer's Thumb', what injury has the client Victor Hatherley suffered when he comes to Dr. Watson?",
+    "ground_truth": "His thumb has been hacked or torn out at the roots, leaving a raw red surface where it used to be; he describes the weapon as being like a cleaver.",
+    "book": "sherlock-holmes",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In 'The Adventure of the Blue Carbuncle', what name was printed on the small card tied to the leg of the lost Christmas goose?",
+    "ground_truth": "The card read 'For Mrs. Henry Baker.'",
+    "book": "sherlock-holmes",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In 'The Adventure of the Noble Bachelor', whom is Lord Robert St. Simon arranged to marry?",
+    "ground_truth": "He is to marry Miss Hatty Doran, the only daughter of Aloysius Doran, a wealthy Californian from San Francisco.",
+    "book": "sherlock-holmes",
+    "type": "character",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In 'The Adventure of the Copper Beeches', who is Holmes's client Violet Hunter and what matter does she come to consult him about?",
+    "ground_truth": "She is a governess (formerly with Colonel Spence Munro) who asks Holmes whether she should accept a situation offered to her as a governess at the Copper Beeches.",
+    "book": "sherlock-holmes",
+    "type": "character",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In 'The Five Orange Pips', who cries out 'K. K. K.!' upon opening the envelope that spills out five dried orange pips?",
+    "ground_truth": "John Openshaw's uncle, Colonel Elias Openshaw, shrieks 'K. K. K.!' and exclaims that his sins have overtaken him.",
+    "book": "sherlock-holmes",
+    "type": "quote-attribution",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In 'The Boscombe Valley Mystery', what does Holmes warn Watson about relying on circumstantial evidence?",
+    "ground_truth": "He warns that circumstantial evidence is very tricky: it may seem to point straight to one conclusion, but shifting your point of view can make it point to something entirely different.",
+    "book": "sherlock-holmes",
+    "type": "thematic",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In 'The Man with the Twisted Lip', which author's writings about narcotic-induced visions led Isa Whitney to begin soaking his tobacco in laudanum?",
+    "ground_truth": "The writings of De Quincey; after reading De Quincey's account of his dreams and sensations, Whitney drenched his tobacco with laudanum to reproduce the same effects.",
+    "book": "sherlock-holmes",
+    "type": "vocab-gap",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In 'The Five Orange Pips', after Colonel Elias Openshaw received five dried orange pips, his brother Joseph later received the same; what written instruction accompanied the pips sent to Joseph?",
+    "ground_truth": "The pips sent to Joseph Openshaw came with the instruction 'Put the papers on the sundial.'",
+    "book": "sherlock-holmes",
+    "type": "multi-hop",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In The Picture of Dorian Gray, how is the 'yellow book' that Lord Henry sends to Dorian described, and what kind of story does it tell?",
+    "ground_truth": "It is described as a poisonous book: a French novel without a plot and with only one character, essentially a psychological study of a young Parisian.",
+    "book": "dorian-gray",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who is Alan Campbell in The Picture of Dorian Gray, and what was his main intellectual interest?",
+    "ground_truth": "Alan Campbell is a former friend of Dorian's whom Dorian blackmails; his dominant intellectual passion was science, and he was devoted to the study of chemistry.",
+    "book": "dorian-gray",
+    "type": "character",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In The Picture of Dorian Gray, who tells the duchess that to recover one's youth one has only to repeat one's follies?",
+    "ground_truth": "Lord Henry says it, advising the duchess to commit her old errors over again to get back her youth.",
+    "book": "dorian-gray",
+    "type": "quote-attribution",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In The Picture of Dorian Gray, the man accidentally shot dead during the hunting party at Selby Royal turns out to be connected to a woman from Dorian's past. Who was he?",
+    "ground_truth": "He was James Vane, the sailor brother of the actress Sibyl Vane; he had been stalking Dorian to avenge his sister and was killed by a stray shot during the shoot.",
+    "book": "dorian-gray",
+    "type": "multi-hop",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In The Picture of Dorian Gray, how does the young actress Sibyl Vane die after Dorian rejects her?",
+    "ground_truth": "She is found dead on the floor of her dressing-room, having swallowed a poison—either prussic acid or white lead.",
+    "book": "dorian-gray",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In The Picture of Dorian Gray, what does the changing portrait represent, as Dorian reveals when he shows it to Basil Hallward?",
+    "ground_truth": "It represents the true condition of Dorian's soul—bearing the marks of his sin and aging—while his living face stays young; Dorian calls it 'the face of my soul.'",
+    "book": "dorian-gray",
+    "type": "thematic",
+    "difficulty": "medium"
+  },
+  {
+    "question": "At the country-house gathering in The Picture of Dorian Gray, what did Dorian glimpse pressed against the conservatory glass that so terrified him he collapsed unconscious?",
+    "ground_truth": "He saw the face of James Vane, Sibyl Vane's brother, watching him through the window, and the shock made him faint into a deathlike swoon.",
+    "book": "dorian-gray",
+    "type": "vocab-gap",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In Mary Shelley's Frankenstein, on what kind of night does Victor finally give life to the creature?",
+    "ground_truth": "It is on a dreary night of November, around one in the morning, that Victor sees the creature's dull yellow eye open and infuses life into it.",
+    "book": "frankenstein",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who is De Lacey in Frankenstein, and what makes him the one cottager the creature dares to approach?",
+    "ground_truth": "De Lacey is the elderly, blind father of the cottage family the creature secretly watches; because he is blind and cannot see the creature's hideous form, the creature hopes to win his goodwill.",
+    "book": "frankenstein",
+    "type": "character",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Whose poem does Victor quote (\"Like one who, on a lonely road, / Doth walk in fear and dread\") as he wanders Ingolstadt dreading the creature after its creation?",
+    "ground_truth": "The lines are quoted from Coleridge's \"The Ancient Mariner\" (The Rime of the Ancient Mariner).",
+    "book": "frankenstein",
+    "type": "quote-attribution",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In Frankenstein, what did the creature find in the pocket of the clothes he had taken from Victor's laboratory, and what did it reveal to him?",
+    "ground_truth": "He found Victor's journal of the four months preceding his creation, which described every step of the work and the details of his \"accursed origin,\" deepening his despair.",
+    "book": "frankenstein",
+    "type": "multi-hop",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which epic poem does the creature in Frankenstein read as if it were true history, leading him to compare his own condition to both Adam and Satan?",
+    "ground_truth": "He reads Milton's Paradise Lost, likening himself sometimes to Adam (united to no other being) and sometimes to Satan, whose envy better emblemized his condition.",
+    "book": "frankenstein",
+    "type": "thematic",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In Frankenstein, how did the newly awakened creature learn that a warming blaze could also injure him?",
+    "ground_truth": "Overjoyed by the heat of an abandoned campfire, he plunged his hand into the glowing embers and jerked it back in pain, realizing the same source could produce opposite effects.",
+    "book": "frankenstein",
+    "type": "vocab-gap",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In The Yellow Wallpaper, which physician does John threaten to send the narrator to in the fall if she does not improve, and how did an acquaintance who had once been treated by that same doctor describe him?",
+    "ground_truth": "John threatens to send her to Weir Mitchell. A friend who had once been under his care said he was just like John and the narrator's brother, only more so.",
+    "book": "the-yellow-wallpaper",
+    "type": "multi-hop",
+    "difficulty": "hard"
+  }
+]

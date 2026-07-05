@@ -1,0 +1,23 @@
+# Weaviate persisted data (see compose.yaml volume)
+/weaviate_data
+/weaviate_data_rag_epub
+
+# Phoenix tracing persisted data (see compose.yaml phoenix-rag-epub volume)
+/phoenix_data_rag_epub
+
+# Gradio
+/flagged
+
+# EPUB books (data, not code) — the sample is force-added as an exception
+/epub
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets / local config (API keys for the eval judge, etc.)
+.env
+
+# Eval run transcripts (full logs; RESULTS.md is the tracked summary)
+eval/logs/

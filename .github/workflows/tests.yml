@@ -1,0 +1,35 @@
+name: tests
+
+# Regression gate: the deterministic harness logic (decide.py gates, eval_diff,
+# generate_samples, golden-set integrity, status/tracing wiring) is fully unit-tested
+# with fakes — no Ollama/Weaviate/GPU/API-key needed — so it runs on a stock runner and
+# keeps `main` green. The live *metric*-regression eval (real models + judge) needs a
+# self-hosted GPU runner + secrets and is intentionally NOT here yet (see eval/RESULTS.md).
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      # CPU torch keeps the install small/fast — the embedder is tiny on CPU and the
+      # generator runs on Ollama, not torch-GPU (matches requirements.txt's intent).
+      - name: Install CPU torch
+        run: pip install "torch>=2.2" --index-url https://download.pytorch.org/whl/cpu
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run test suite
+        run: python -m pytest tests/ -q
+      # Space variant imports rag_pipeline WITHOUT weaviate/ollama installed —
+      # keep the lazy imports honest (uninstall, then import).
+      - name: Minimal-env import check (lazy imports)
+        run: |
+          pip uninstall -y weaviate-client llama-index-vector-stores-weaviate llama-index-llms-ollama
+          python -c "import rag_pipeline, query; print('lazy-import check OK')"
