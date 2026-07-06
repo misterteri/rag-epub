@@ -2,8 +2,8 @@
 
 > A **reusable map** for improving *any* RAG system. Pure logic — no project specifics.
 > Copy it onto a new build and follow the loop. For *this* project's current position and
-> next lever see the `## Status` block in `CLAUDE.md`; for the full experiment history see
-> `eval/RESULTS.md`.
+> next lever see the `## Results` section in the top-level `README.md`; for the full
+> experiment history see `eval/RESULTS.md`.
 
 ## The core idea
 

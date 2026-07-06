@@ -4,6 +4,12 @@ Local-first **Retrieval-Augmented Generation** over EPUB books, built around an
 eval-gated tuning loop: every retrieval or generation change is measured against a
 100-question golden set before it's kept.
 
+[![Try the live demo](https://huggingface.co/datasets/huggingface/badges/resolve/main/open-in-hf-spaces-md-dark.svg)](https://huggingface.co/spaces/misterteri/rag-epub)
+
+Want to try it with zero setup first? The [hosted Space](https://huggingface.co/spaces/misterteri/rag-epub)
+runs a lighter CPU-friendly config (dense-only retrieval, a smaller reranker) — see
+[`space/README.md`](space/README.md) for the exact deltas vs. the evaluated config below.
+
 ## Quickstart
 
 Prerequisites: Python 3.11 (a conda env works well: `conda create -n rag-epub

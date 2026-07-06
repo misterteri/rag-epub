@@ -40,7 +40,13 @@ echo "== scrub gates =="
 # there's no --include/--exclude ordering interaction to worry about.)
 fail=0
 grep -rn "marce-d" "$EXPORT_DIR" --exclude=release_public.sh && { echo "GATE HIT: marce-d"; fail=1; }
+grep -rn "mgilbertt" "$EXPORT_DIR" --exclude=release_public.sh && { echo "GATE HIT: mgilbertt"; fail=1; }
 grep -rn "40/40/20" "$EXPORT_DIR" --exclude=release_public.sh && { echo "GATE HIT: 40/40/20"; fail=1; }
+# Generic absolute-home-path leak: catches this class regardless of username (e.g. a
+# prebuilt index persisting filename_as_id's absolute source path -- caught live in
+# space/index/*.json, 2026-07-06). Broader than the two username literals above, which
+# only catch usernames already known to have leaked once.
+grep -rnE "/home/[a-zA-Z0-9_.-]+" "$EXPORT_DIR" --exclude=release_public.sh && { echo "GATE HIT: absolute /home/ path"; fail=1; }
 # Full-file-coverage "-latest" gate: no --include allowlist (that missed .env.example,
 # *.json, Modelfile, requirements.txt, etc.) -- scan every text file in the export.
 # -I skips binaries (the EPUBs live in the curated tree too). Exemptions are anchored
