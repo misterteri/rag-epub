@@ -37,9 +37,17 @@ PERSIST_DIR = str(Path(__file__).resolve().parent / "index")
 # golden-set edits from silently changing the demo. One book-identifying question per
 # book + 2 extras; quote-attribution / famous-first-line questions deliberately avoided
 # (known retrieval-gap class under the lighter demo config — spec §2.2).
+#
+# 2026-07-13: swapped the Pride and Prejudice question off "Mr. Darcy's estate" --
+# consistently failed live ("context does not contain the answer") despite retrieval
+# finding the right book. Root cause: the novel never states "Pemberley is Mr. Darcy's
+# estate" in one sentence -- it's established by accumulated indirect references across
+# many chapters, which no single reranked-to-5 chunk captures. This is a different, harder
+# class than the quote-attribution gap above (inferential/multi-hop, not retrieval depth) --
+# swapped to a directly-stated fact instead, verified live 3/3.
 EXAMPLE_QUESTIONS = [
     "What object in the room does the narrator of The Yellow Wallpaper become obsessed with?",
-    "What is the name of Mr. Darcy's estate in Pride and Prejudice?",
+    "What is the name of Mr. Bennet's estate in Pride and Prejudice?",
     "At which university does Victor Frankenstein study natural philosophy and learn the secret of bestowing life?",
     "What is the name of the captain obsessed with hunting the white whale in Moby-Dick?",
     "Which professor leads the effort to destroy Dracula?",
